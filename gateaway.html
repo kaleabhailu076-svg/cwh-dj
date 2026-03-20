@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Secret Portal 🔐</title>
+  <style>
+    body {
+      background: #2d1b2d;
+      font-family: 'Arial', sans-serif;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      height: 100vh;
+      margin: 0;
+    }
+    .gateway-box {
+      background: white;
+      padding: 40px;
+      border-radius: 30px;
+      text-align: center;
+      max-width: 500px;
+      border: 3px solid #ff69b4;
+      box-shadow: 0 0 50px rgba(255,105,180,0.5);
+    }
+    h2 {
+      color: #ff69b4;
+      font-size: 32px;
+    }
+    .legal-text {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 15px;
+      font-family: 'Courier New', monospace;
+      text-align: left;
+      margin: 30px 0;
+      border-left: 5px solid #ff69b4;
+    }
+    .btn-allow {
+      background: #ff69b4;
+      color: white;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 18px;
+      font-weight: bold;
+      cursor: pointer;
+      margin: 10px;
+    }
+    .btn-decline {
+      background: #ddd;
+      color: #333;
+      padding: 15px 40px;
+      border: none;
+      border-radius: 50px;
+      font-size: 18px;
+      cursor: pointer;
+      margin: 10px;
+    }
+    .btn-allow:hover { background: #ff1493; }
+    .btn-decline:hover { background: #ccc; }
+  </style>
+</head>
+<body>
+  <div class="gateway-box">
+    <h2>🔐 OFFICIAL LEGAL NOTICE</h2>
+    <div class="legal-text">
+      <p>⚠️ WARNING: You are about to enter:</p>
+      <p><strong>"HILENA'S TOP SECRET BIRTHDAY VAULT"</strong></p>
+      <p>This area contains:</p>
+      <ul>
+        <li>Embarrassing (but cute) stories</li>
+        <li>Photos that will make you cry happy tears</li>
+        <li>Messages from people who love you most</li>
+      </ul>
+      <p>By clicking ALLOW, you confirm that you are:</p>
+      <p>✅ THE ONE AND ONLY HILENA</p>
+      <p>✅ Ready for surprises</p>
+      <p>✅ Okay with crying happy tears</p>
+    </div>
+    
+    <button class="btn-allow" onclick="window.location.href='memiries.html'">
+      ✅ ALLOW - I'M HILENA!
+    </button>
+    <button class="btn-decline" onclick="window.location.href='landing.html'">
+      ❌ DECLINE - Take me back
+    </button>
+  </div>
+</body>
+</html>
